@@ -1,1 +1,4 @@
 
+[submodule "modules/signalrgb"]
+	path = modules/signalrgb
+	url = https://github.com/SRGBmods/QMK_Community_Module

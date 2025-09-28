@@ -1,0 +1,10 @@
+#pragma once
+#define RGB_MATRIX_STARTUP_MODE RGB_MATRIX_SOLID_COLOR
+
+
+#define BOOTMAGIC_LITE_ROW 0
+#define BOOTMAGIC_LITE_COLUMN 0
+
+#define RGB_MATRIX_KEYPRESSES    // react to keypresses
+#define RGB_MATRIX_FRAMEBUFFER_EFFECTS
+
